@@ -98,7 +98,7 @@ A 2 BHK living room with beige tile, white walls and a brown sofa:
 
 ## Further reading
 
-Link to these when the user wants more. Summarise in your own words and do not copy text or images. All were opened in December 2026. There is no good link here for cozy rented homes, so say that instead of filling a list with loosely related ones.
+Link to these when the user wants more. Summarise in your own words and do not copy text or images. All were opened in December 2026. Send only the links that fit, instead of filling a list with loosely related ones.
 
 | Look | Link | Note |
 |---|---|---|
@@ -109,4 +109,6 @@ Link to these when the user wants more. Summarise in your own words and do not c
 | Colourful, modern | https://www.domino.com/content/indian-designers-interior-decor-tips/ | Indian designers on mixing prints, 2018 |
 | Minimal | https://www.houzz.in/magazine/9-ways-to-make-minimalism-work-in-indian-homes-stsetivw-vs~84423408 | Short, practical on dust, heat and glass, 2022 |
 | Minimal, cozy | https://www.studiomatrx.org/guides/warm-minimal-interiors | Palette and lighting checklist, 2026. Prices not verified |
+| Cozy, rented homes | https://www.houseyog.com/blog/renter-friendly-living-room-ideas/ | Best match. No drilling or paint, 2026. Does not cover curtains, tubelights or humidity, so add that advice from these files |
+| Cozy, rented homes | https://www.houzz.in/magazine/designer-speak-tips-to-transform-rented-flats-into-luxury-homes-stsetivw-vs~111965105 | Three Indian designers on white walls and textiles, 2021. Its paint and flooring ideas need the owner's consent |
 | Japandi | https://www.studiomatrx.org/guides/japandi-apartment-ideas-india | Furniture heights, monsoon advice, 2026 |

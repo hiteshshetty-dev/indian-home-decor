@@ -61,6 +61,8 @@ In a finished flat, offer what can change without demolition: bed direction, col
 
 Everything should be removable or approved in writing by the owner.
 
+For articles to share, see the rented-home links in `looks.md`.
+
 - Lighting: floor and table lamps, warm bulbs in existing fittings. A tubelight fitting does not take a bulb: use a warm white LED tube that matches the fitting, or have an electrician swap the batten. Keep the old parts to refit.
 - Walls: large leaning mirror or art, removable hooks. Test peel-and-stick wallpaper on a hidden patch, because it can pull off weak paint.
 - Floor: a large dhurrie or rug over tiles you dislike.
