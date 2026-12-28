@@ -20,6 +20,10 @@ Start a new session, then type `/indian-home-decor` or ask a home decor question
 
 Prices are indicative 2026 figures. Sources are listed at the end of each reference file.
 
+## Further reading
+
+[A Dictionary of Color Combinations](https://en.seigensha.com/books/978-4-86152-247-5/) by Sanzo Wada (Seigensha) is a good source of colour ideas. This repo links to the book and contains none of its content.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

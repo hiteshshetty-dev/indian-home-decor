@@ -65,6 +65,14 @@ Hex values are approximate and for screens only.
 | Coastal | Soft white `#F6F5F0` | Cane `#C8A877` | Indigo `#2F4468` | Humid cities, bright rooms |
 | Festive jewel | Ivory `#F2E9D8` | Deep teal `#1F5557` | Marigold `#E0992B` | One feature room, not a whole small flat |
 
+## Further inspiration: a book to suggest
+
+If the user wants less expected colours, or a Japanese or vintage feel, suggest *A Dictionary of Color Combinations* by Sanzo Wada (Seigensha): https://en.seigensha.com/books/978-4-86152-247-5/
+
+- The book is copyrighted. Link to it, but do not list its combinations or colour values, from memory or from other sites.
+- If the user owns it, ask which combination they like and have them describe the colours. Then fit those colours to their room.
+- The book shows colours together, not rooms. Give the palest colour the 60%, one mid-tone the 30% and the strongest the 10%. Soften pale tints further for full walls, and test a patch.
+
 ## By room
 
 - **Living:** light base, at most two deeper elements out of wall, sofa and curtains. With a dark sofa, keep any coloured wall light to medium.
