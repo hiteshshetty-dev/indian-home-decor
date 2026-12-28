@@ -5,7 +5,7 @@ A Claude skill that gives interior design, decor and colour advice for homes in 
 ## Install in Claude Code
 
 ```bash
-git clone git@github.com:hiteshshetty-dev/indian-home-decor.git ~/.claude/skills/indian-home-decor
+git clone https://github.com/hiteshshetty-dev/indian-home-decor.git ~/.claude/skills/indian-home-decor
 ```
 
 Start a new session, then type `/indian-home-decor` or ask a home decor question.
