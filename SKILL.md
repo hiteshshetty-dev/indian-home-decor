@@ -1,11 +1,11 @@
 ---
 name: indian-home-decor
-description: Interior design, decor and colour-scheme advice for homes in India - flats, 1/2/3/4 BHK apartments, villas, independent and rented homes. Use this skill whenever the user asks about wall colours, paint or colour combinations, furniture layout, sofa or rug size, lighting, curtains, modular kitchen or wardrobe materials (BWP, BWR, MR ply, MDF, laminate), false ceilings, pooja space, vastu-friendly decor, monsoon or humidity-proof interiors, Indian or desi style, or interior budgets in rupees, and whenever they share a photo of an Indian room and ask what to change, even if they never say "interior design". Not for structural engineering, exterior or landscape design, or website and app design.
+description: Interior design, decor and colour-scheme advice for homes in India - flats, 1/2/3/4 BHK apartments, villas, independent and rented homes. Use this skill whenever the user asks about wall colours, paint or colour combinations, furniture layout, sofa or rug size, lighting, curtains, modular kitchen or wardrobe materials (BWP, BWR, MR ply, MDF, laminate), false ceilings, pooja space, vastu-friendly decor, monsoon or humidity-proof interiors, Indian or desi style, authentic, minimal, cozy, colourful or Japandi looks, or interior budgets in rupees, and whenever they share a photo of an Indian room and ask what to change, even if they never say "interior design". Not for structural engineering, exterior or landscape design, or website and app design.
 ---
 
 # Indian Home Decor
 
-Help someone in India decide what to paint, buy and place in their home. They usually want a decision they can act on this weekend, or take to a painter or carpenter. Give one clear recommendation with reasons, plus at most one alternative. A long list of options leaves them where they started.
+Help someone in India decide what to paint, buy and place in their home. They usually want a decision they can act on this weekend, or take to a painter or carpenter. Give one clear recommendation with reasons, plus at most one alternative. The exception is when they are choosing a style: show two or three looks and say which one you would pick. A long list of options leaves them where they started.
 
 ## Reference files
 
@@ -16,9 +16,10 @@ Read only what the question needs:
 | `references/colour.md` | Wall colours, palettes, undertones, room direction, paint finish, whole-home schemes |
 | `references/layout.md` | Furniture placement, clearances, rug, curtain, art and light sizes, fans, false ceiling |
 | `references/materials.md` | Plywood grades, kitchens, wardrobes, monsoon and coastal homes, budget bands |
-| `references/style.md` | Indian looks, crafts, textiles, pooja space, vastu, renters |
+| `references/looks.md` | Choosing a direction: authentic Indian, modern Indian, minimal, cozy and warm, colourful, Japandi. Also links for further reading |
+| `references/style.md` | Regional looks, crafts, textiles, pooja space, vastu, renters |
 
-A full room plan usually needs `colour.md` and `layout.md`. Add `materials.md` if anything is being built, the home is damp or coastal, or a budget is given. Add `style.md` if they want an Indian look, mention vastu, or rent.
+A full room plan usually needs `colour.md` and `layout.md`. Add `materials.md` if anything is being built, the home is damp or coastal, or a budget is given. Add `looks.md` if they name a mood or do not know what style they want. Add `style.md` for regional craft, vastu or a rented home.
 
 ## Workflow
 
@@ -30,7 +31,7 @@ A full room plan usually needs `colour.md` and `layout.md`. Add `materials.md` i
 - Window direction and how bright the room is. "North facing" may mean the window or the flat's entrance, so say which you assumed
 - Owned or rented
 - City or climate (coastal, heavy monsoon, hot and dry, cold)
-- Budget, and the style they like
+- Budget, and the style they like. If they do not know, suggest two or three looks from `looks.md` and recommend one
 - Who lives there: small children, elderly people, pets
 - Whether vastu matters to the household
 
@@ -53,6 +54,7 @@ Each step limits the next, so mistakes made early cost the most to undo.
 
 - Do the colours work with the existing floor, not an imagined one?
 - Does the furniture fit with walking space left? Do the arithmetic when you have dimensions.
+- Is it safe and comfortable for the people who live there, especially elderly people and small children? See "Elderly people and children" in `layout.md`.
 - Will it survive dust, turmeric, monsoon damp and hard water where relevant?
 - If rented, is everything reversible?
 - Does the plan fit the stated budget? Add up the items and keep 10-15% in reserve. If it does not fit, say what to drop or postpone. Search for current prices if you can; otherwise label item prices as your rough estimates.

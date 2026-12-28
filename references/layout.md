@@ -93,6 +93,14 @@ Use three layers: ambient, task and accent. One tube light flattens a room.
 - Limit the false-ceiling drop to about 100 mm. [S] In a flat with a ceiling near 9 ft, a border or a partial ceiling keeps the height.
 - Do not place an AC directly over the head of the bed. Leave service access.
 
+## Elderly people and children
+
+- Give elderly people a firm chair with arms and a seat about 18-19 in high. Low sofas, floor seating and low beds are hard on knees and hips.
+- Put an anti-slip pad under every rug, and avoid loose small rugs on walking paths.
+- Add a night light between bed and bathroom, and a switch within reach of the bed.
+- Use matte or anti-skid tiles in bathrooms, with grab bars fixed into solid wall.
+- With small children, choose rounded corners, fix tall furniture and TVs to the wall, and keep cords, brass and glass out of reach.
+
 ## Storage
 
 - Plan about double the storage you think you need. [S]

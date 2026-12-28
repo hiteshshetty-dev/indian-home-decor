@@ -6,7 +6,9 @@ Items marked [S] come from the sources at the end. The rest is general practice.
 
 Keep the base plain and add craft in measured doses. [S] One or two Indian features per room look deliberate. Six look like an emporium, and too much craft makes a flat feel dark. [S]
 
-## Looks
+## Regional looks
+
+For moods such as minimal or cozy, see `looks.md`.
 
 | Look | Base | Signature pieces | Suits |
 |---|---|---|---|
@@ -59,7 +61,7 @@ In a finished flat, offer what can change without demolition: bed direction, col
 
 Everything should be removable or approved in writing by the owner.
 
-- Lighting: floor and table lamps, warm bulbs in existing fittings. Keep the old bulbs.
+- Lighting: floor and table lamps, warm bulbs in existing fittings. A tubelight fitting does not take a bulb: use a warm white LED tube that matches the fitting, or have an electrician swap the batten. Keep the old parts to refit.
 - Walls: large leaning mirror or art, removable hooks. Test peel-and-stick wallpaper on a hidden patch, because it can pull off weak paint.
 - Floor: a large dhurrie or rug over tiles you dislike.
 - Windows: curtains on the existing rod.

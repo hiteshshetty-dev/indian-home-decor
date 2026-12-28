@@ -16,6 +16,7 @@ Start a new session, then type `/indian-home-decor` or ask a home decor question
 - `references/colour.md`: floors, room direction, palettes, paint finish
 - `references/layout.md`: clearances, sizes, lighting, fans
 - `references/materials.md`: plywood grades, damp and coastal homes, costs
+- `references/looks.md`: six looks to choose from (authentic Indian, modern Indian, minimal, cozy and warm, colourful, Japandi) and further reading
 - `references/style.md`: regional looks, crafts, pooja space, vastu, rented homes
 
 Prices are indicative 2026 figures. Sources are listed at the end of each reference file.

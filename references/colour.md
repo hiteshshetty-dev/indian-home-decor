@@ -16,6 +16,7 @@ Items marked [S] come from the sources at the end. Everything else is general de
 |---|---|---|---|
 | Beige, cream or ivory vitrified tile | Yellow or pink | Warm white, cream, sand, sage, terracotta, teak | Blue-grey and stark white, which make the tile look dirty |
 | White or grey-veined marble | Cool or neutral | Soft white, greige, sage, navy, walnut | Yellow creams |
+| Plain white vitrified tile | Neutral or cool | Sand, oatmeal, sage, terracotta, medium wood, a large rug | Yellowish cream, which looks dingy beside pure white |
 | Grey tile | Cool | Warm white, greige, muted blue or green, wood to add warmth | Grey on every wall, which feels flat |
 | Kota stone | Green-grey | Off-white, olive, mustard accents, cane, dark wood | Pink-beige walls |
 | Red oxide or terracotta | Strong warm | Off-white, cream, deep green, brass, dark wood | Red or orange walls |
