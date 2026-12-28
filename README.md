@@ -19,3 +19,7 @@ Start a new session, then type `/indian-home-decor` or ask a home decor question
 - `references/style.md`: regional looks, crafts, pooja space, vastu, rented homes
 
 Prices are indicative 2026 figures. Sources are listed at the end of each reference file.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
